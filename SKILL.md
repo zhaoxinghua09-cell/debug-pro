@@ -4,7 +4,7 @@ displayName: debug-pro
 slug: debug-pro
 author: 诺声(Logos)@SynomosAI
 copyright: SynomosAI
-version: 2.1.4
+version: 2.1.5
 license: MIT
 description: >-
   Language-agnostic 7-step debugging protocol (reproduce -> locate the layer -> minimize -> hypothesize -> verify -> fix -> regress) with a zero-dependency offline toolchain that turns 'I reproduced it' into checkable evidence: triage extracts exception type, last stack frame, exit code, HTTP status and timestamps from raw logs; envsnap builds a paste-ready environment block with every KEY / TOKEN / SECRET / PASS / CRED / AUTH / COOKIE value redacted; reprocheck grades the five minimum elements of a reproduction report and names the missing ones. · Ships a 10-case golden set with a re-executable runner, a layered symptom lookup, a 5-item pre-delivery self-check and degradation rules. · Faithful by design: no unobserved cause is invented, any claim lacking reproducible evidence is marked unconfirmed.
