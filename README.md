@@ -1,5 +1,22 @@
 # debug-pro · 排障专家
 
+[![skills.sh](https://skills.sh/b/zhaoxinghua09-cell/debug-pro)](https://skills.sh/zhaoxinghua09-cell/debug-pro) [![LobeHub](https://img.shields.io/badge/LobeHub-Skills%20Market-6f42c1)](https://lobehub.com/skills/zhaoxinghua09-cell-debug-pro)
+
+## Install
+
+```bash
+npx skills add zhaoxinghua09-cell/debug-pro
+```
+
+One command, no sign-in. Works with Claude Code, Codex, Cursor, Windsurf, Gemini CLI, VS Code, Zed and any agent that reads `SKILL.md`.
+
+**Use when**
+- a bug will not reproduce on your machine and you need a minimal repro
+- you are staring at a stack trace, exit code or HTTP status and need the layer
+- a test is flaky and you need evidence instead of guesses
+- you suspect an environment or dependency mismatch between machines
+- you need a root-cause write-up that another engineer can re-run
+
 <!-- LGD-ECOSYSTEM -->
 [![verifiability](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaoxinghua09-cell%2Flgd-skill-review%2Fmain%2Fbench%2Fbadge.json)](https://zhaoxinghua09-cell.github.io/lgd-skill-review/benchmark.html)
 
