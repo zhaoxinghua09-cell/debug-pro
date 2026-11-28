@@ -57,14 +57,13 @@ display_name_en: debug-pro
 
 
 
-# debug-pro · 精简版（v2.2.0-slim）
+# debug-pro
 
+**Iron law:** no cause without reproducible evidence. Any verdict that cannot be found verbatim in the log is reported as unconfirmed, never asserted.
 
+**Use when:** stack trace, exit code, HTTP status, flaky test, cannot-reproduce, environment mismatch, dependency conflict, regression hunt.
 
-原 306 行 / 22 个 H2 / 4 份 references → 本页 60 行 / 2 模块 / 1 份 `references/details.md`。
-
-依据 SkillsBench（arXiv 2602.12670）：聚焦型胜全面型。
-
+> Slim body by design. Reproduction proof: `python demo/prove_evidence.py` (exit code 0 = pass). Full procedures live in `references/details.md`.
 
 
 ## 1 用法：只决定一件事——故障在哪一层
